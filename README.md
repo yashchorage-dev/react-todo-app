@@ -7,16 +7,16 @@ This app allows users to **add, edit, delete, and mark tasks as complete**, with
 
 ## 🚀 Features
 
-- ➕ Add new tasks  
-- ✏️ Edit existing tasks inline  
-- ✅ Mark tasks as completed  
-- 🗑️ Delete tasks  
-- 💾 Persistent data storage with JSON Server  
-- ⚡ Auto UI updates using React Hooks (`useState`, `useEffect`)
+-  Add new tasks  
+-  Edit existing tasks inline  
+-  Mark tasks as completed  
+-  Delete tasks  
+-  Persistent data storage with JSON Server  
+-  Auto UI updates using React Hooks (`useState`, `useEffect`)
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Category | Technology |
 |-----------|-------------|
@@ -31,22 +31,27 @@ This app allows users to **add, edit, delete, and mark tasks as complete**, with
 
 Follow these steps to set up and run the project locally 👇  
 
-### 1️⃣ Clone the repository
+### 1️. Clone the repository
 ```bash
 git clone https://github.com/yashchorage-dev/react-todo-app.git
 cd react-todo-app
-3️⃣ Install JSON Server
+
+2️. Install dependencies
+
+Install all the required npm packages for React:
+
+npm install
+3️. Install JSON Server
 
 If you don’t have json-server installed globally:
 
 npm install -g json-server
-
-
-Or install it locally as a dev dependency:
+Or
+install it locally as a dev dependency:
 
 npm install json-server --save-dev
 
-4️⃣ Start the JSON Server
+4️. Start the JSON Server
 
 Start the fake REST API using your local db.json file:
 
@@ -58,11 +63,10 @@ npx json-server --watch db.json --port 5000
 Resources
 http://localhost:5000/tasks
 
-
 Visit http://localhost:5000/tasks
  to view your data.
 
-5️⃣ Start the React app
+5️. Start the React app
 
 Open another terminal window and run:
 
